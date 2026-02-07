@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Your Birthday Message 💖</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="message">
+
+  <div class="container">
+    <h2>💖 A Special Message 💖</h2>
+    <p id="msg">Click below to open your birthday wish!</p>
+
+    <button onclick="showMessageScene()">Open Your Message 💌</button>
+    <button onclick="goToPage('index.html')">⬅ Back</button>
+  </div>
+
+  <!-- Cartoon Scene -->
+  <div id="scene" class="hidden">
+    <div class="girl">👧</div>
+    <div class="heart-balloon" style="left:45%;">💖</div>
+    <div class="heart-balloon" style="left:50%;">💗</div>
+    <div class="heart-balloon" style="left:55%;">💘</div>
+  </div>
+  <button onclick="cutCake()">Cut The Cake 🍰</button>
+
+<div id="cakeArea"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
